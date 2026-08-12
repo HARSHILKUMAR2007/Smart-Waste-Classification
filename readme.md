@@ -74,7 +74,7 @@ project/
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/your-username/waste-classification.git
+git clone https://github.com/HARSHILKUMAR2007/waste-classification.git
 cd waste-classification
 ```
 
